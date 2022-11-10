@@ -1,0 +1,6 @@
+Khi nói đến việc mặc quần áo vào mùa hè, chúng ta tìm đến những rung cảm tự nhiên của mùa để tạo cảm hứng cho vẻ ngoài hàng ngày của chúng ta. Đối với trang phục mùa thu, chúng tôi đã sẵn sàng kinh doanh các loại vải lanh và vải bông để lấy chất liệu cashmere, da lộn và denim.
+
+Seth Weisser, người đồng sáng lập và CEO của What Goes Around Comes Around, nói với [BAZAAR.com](https://www.harpersbazaar.com/): “Mùa thu phải là thời điểm tuyệt vời nhất trong năm đối với thời trang. "Sự thay đổi thời tiết mở ra rất nhiều cơ hội cho tủ quần áo — một trong những món đồ yêu thích của cá nhân chúng tôi là áo khoác. Mùa thu năm nay, chúng tôi đang tìm kiếm một chiếc moto da, áo khoác blazer ngoại cỡ, và tất nhiên, những chiếc áo khoác vải tweed và bouclé mang tính biểu tượng của Chanel." - Ý tưởng trang phục mùa thu hoàn hảo
+
+Ngoài những cơ hội nổi bật về áo khoác, những món đồ quan trọng nhất định, từ quần jean rộng thùng thình đến quần kaki, áo vest đan và tất nhiên, giày ống và túi xách, tất cả đều làm tăng thêm vẻ ngoài mùa thu tuyệt đẹp. Phía trước, hãy mua 12 bộ trang phục theo ý tưởng trang phục mùa thu hoàn hảo này nhé. Nếu yêu tất cả mọi thứ mùa thu làm cho chúng ta trở nên cơ bản, chúng ta sẽ không có nó theo cách nào khác.
+Xem thêm tại: https://sem2022.site/2022/11/10/y-tuong-trang-phuc-mua-thu-hoan-hao/
