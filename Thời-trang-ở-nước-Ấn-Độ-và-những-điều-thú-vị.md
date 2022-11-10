@@ -1,0 +1,4 @@
+Thời trang ở nước Ấn Độ mang trong mình nền văn hóa lâu đời của quốc gia này. Nó sở hữu sự cong phu và cầu kỳ nhưng cũng không kém phần tinh tế. Vậy hãy cùng tìm hiểu những sự thật thú vị về thời trang ở đất nước này.
+
+Ấn Độ được biết đến là một quốc gia rộng lớn và đông dân với hơn một tỉ người. Có hai con sông lớn là sông Ấn và sông Hằng chảy qua, ngoài ra còn có Ấn Độ Dương và dãy núi Himalaya bao quanh. Đất nước này được biết đến với đa tôn giáo lớn phát triển như Phật giáo, Hồi giáo, Hindu giáo, … Ẩm thực vô cùng đa dạng và phong phú, đây được mệnh danh là “đất nước của gia vị”. Bollywood là nơi ra đời của hầu hết các bộ phim Ấn hoành tráng. Và thật thiếu sót nếu bỏ qua ngành thời trang của cường quốc này.
+Xem thêm tại: https://sem2022.site/2022/10/27/thoi-trang-o-nuoc-an-do/
