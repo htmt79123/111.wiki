@@ -1,0 +1,2 @@
+Thương hiệu xa xỉ này đã tồn tại trong nhiều thập kỷ, nổi tiếng toàn cầu và trở thành một trong những cái tên nổi tiếng nhất thế giới trong lĩnh vực thời trang. Nhưng ngoài việc là một cái tên gia dụng và bán những món đồ xa xỉ trên khắp thế giới, còn điều gì để biết về 11 sự thật thú vị về Louis Vuitton?
+Xem thêm tại: https://sem2022.site/2022/11/10/su-that-thu-vi-ve-louis-vuitton/
