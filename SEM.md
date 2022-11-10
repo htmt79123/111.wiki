@@ -1,0 +1,2 @@
+Thời trang là lĩnh vực luôn chứng nhận những điều mới mẻ, sự chuyển đổi và thay đổi mới. Trải qua nhiều thời kỳ vàng son, thế giới thời trang đã làm lay động giới mộ điệu với nhiều xu hướng và phong cách độc đáo
+Xem thêm tại: https://sem2022.site/
